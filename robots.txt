@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /assets/pages/emailjs-template.html
+Disallow: /assets/pages/emailjs-autoreply-template.html
+
+Sitemap: https://kibirukelvin.spectretechltd.com/sitemap.xml
