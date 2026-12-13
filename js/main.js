@@ -180,7 +180,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (typedEl) {
     const roles = [
       'Full Stack Web Developer',
-      'Computer Science Student',
+      'System Architect',
       'Founder & CEO of Spectre',
       'Software Developer',
       'Graphics Designer',
