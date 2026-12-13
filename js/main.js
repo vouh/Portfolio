@@ -179,11 +179,11 @@ document.addEventListener('DOMContentLoaded', () => {
   const typedEl = document.getElementById('typedText');
   if (typedEl) {
     const roles = [
-      'Full Stack Developer',
-      'Mobile App Developer',
+      'Software Engineer',
+      'Full Stack Engineer',
+      'Mobile App Engineer',
       'System Architect',
       'Founder & CEO of Spectre',
-      'Software Developer',
       'Graphics Designer',
       'AI & Prompt Engineer',
       'Virtual Assistant'
