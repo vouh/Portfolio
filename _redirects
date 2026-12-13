@@ -1,0 +1,12 @@
+# Clean URLs (no .html in the address bar)
+/projects              /assets/pages/projects.html    200
+/projects/             /assets/pages/projects.html    200
+/contact               /assets/pages/contact.html     200
+/contact/              /assets/pages/contact.html     200
+
+# Hide .html / old paths from the URL
+/index.html                    /            301!
+/assets/pages/projects.html    /projects    301!
+/assets/pages/projects         /projects    301!
+/assets/pages/contact.html     /contact     301!
+/assets/pages/contact          /contact     301!
