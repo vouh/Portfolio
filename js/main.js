@@ -179,7 +179,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const typedEl = document.getElementById('typedText');
   if (typedEl) {
     const roles = [
-      'Full Stack Web Developer',
+      'Full Stack Developer',
+      'Mobile App Developer',
       'System Architect',
       'Founder & CEO of Spectre',
       'Software Developer',
